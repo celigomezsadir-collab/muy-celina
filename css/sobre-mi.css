@@ -884,3 +884,19 @@
     right: 0
   }
 }
+
+@media (max-width: 768px) {
+
+    .bag-stage {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        aspect-ratio: 4 / 5;
+        height: auto;
+    }
+
+    .bag-stage img {
+        max-width: 100%;
+    }
+
+}

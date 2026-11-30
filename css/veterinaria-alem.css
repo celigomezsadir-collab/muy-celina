@@ -109,6 +109,11 @@
     padding-bottom: .5rem;
 }
 
+.alem-track img,
+.alem-track video {
+    border-radius: 24px;
+}
+
 .alem-case figure {
     position: relative;
     margin: 0;
