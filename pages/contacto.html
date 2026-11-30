@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="../css/contacto.css">
     <link rel="stylesheet" href="../css/compact.css">
 </head>
-
+<script src="../js/contact-form.js">
 <body>
     <header class="topbar">
         <div class="container nav"><a class="brand" href="../index.html" aria-label="Muy Celina, inicio"><img
@@ -43,7 +43,8 @@
                     <div class="contact-page__panel">
                         <div class="contact-page__panel-head"><span>01 / CONTAME TU IDEA</span><span>✳</span></div>
                         <h2 class="serif">Empecemos <em>por acá.</em></h2>
-                        <form id="contacto-page-form" class="contact-page__form">
+                        <form id="contacto-page-form" class="contact-page__form" action="https://formspree.io/f/myewqjwa" method="POST" data-formspree>
+                            <input type="hidden" name="origen" value="contacto">
                             <div class="contact-page__fields"><label>Tu nombre *<input name="nombre" type="text"
                                         autocomplete="name" placeholder="¿Cómo te llamás?" required></label><label>Tu
                                     email *<input name="email" type="email" autocomplete="email"
@@ -59,10 +60,8 @@
                                         <option>Otro / No estoy segura</option>
                                     </select></label><label class="full">Contame un poquito más *<textarea
                                         name="mensaje" rows="5" placeholder="¿Qué tenés en mente?"
-                                        required></textarea></label></div><button class="button" type="submit">Preparar
-                                mi consulta ↗</button>
-                            <p class="contact-page__notice">Se abrirá tu aplicación de correo con el mensaje listo para
-                                enviar. Revisalo y confirmá el envío desde allí.</p>
+                                        required></textarea></label></div><button class="button" type="submit">Enviar consulta ↗</button>
+                            <p class="contact-page__notice" data-form-status role="status"></p>
                         </form>
                     </div>
                 </div>
