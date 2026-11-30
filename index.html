@@ -343,34 +343,50 @@
                 </div>
             </div>
         </section>
-        <section class="contact-wrap" id="contacto">
-            <div class="container">
-                <div class="contact-card">
-                    <div class="contact-photo"><img src="assets/images/contacto-editorial.jpg"
-                            alt="Inspiración editorial y escritorio creativo" loading="lazy"></div>
-                    <div class="contact-content">
-                        <div class="eyebrow">Contacto ✳</div>
-                        <h2 class="serif">¿Trabajamos<br>juntos?</h2>
-                        <p>Contame sobre tu marca, tu proyecto o esa idea que tenés en mente. Me encantaría conocer más
-                            y ver cómo podemos hacerlo realidad.</p>
-                        <form id="contact-form" class="form-grid"><input name="nombre" placeholder="Nombre *"
-                                aria-label="Nombre" required><input name="email" type="email" placeholder="Email *"
-                                aria-label="Email" required><input name="marca" placeholder="Marca o empresa *"
-                                aria-label="Marca o empresa" required><select name="servicio"
-                                aria-label="Servicio de interés" required>
-                                <option value="" disabled selected>Servicio de interés *</option>
-                                <option>Social Media & Content</option>
-                                <option>Creative & Branding</option>
-                                <option>Paid Media & Performance</option>
-                                <option>Growth & Analytics</option>
-                                <option>Otro / No estoy seguro</option>
-                            </select><textarea name="mensaje" placeholder="Contame sobre tu proyecto *"
-                                aria-label="Mensaje" required></textarea><button class="button" type="submit">Enviar
-                                consulta →</button></form>
-                    </div>
-                </div>
+<section class="contact-wrap" id="contacto">
+    <div class="container">
+        <div class="contact-card">
+            <div class="contact-photo">
+                <img src="assets/images/contacto-editorial.jpg"
+                    alt="Inspiración editorial y escritorio creativo" loading="lazy">
             </div>
-        </section>
+
+            <div class="contact-content">
+                <div class="eyebrow">Contacto ✳</div>
+                <h2 class="serif">¿Trabajamos<br>juntos?</h2>
+                <p>Contame sobre tu marca, tu proyecto o esa idea que tenés en mente. Me encantaría conocer más
+                    y ver cómo podemos hacerlo realidad.</p>
+
+                <form id="contact-form" class="form-grid"
+                    action="https://formspree.io/f/myewqjwa" method="POST" data-formspree>
+                    <input type="hidden" name="origen" value="inicio">
+
+                    <input name="nombre" type="text" placeholder="Nombre *"
+                        aria-label="Nombre" autocomplete="name" required>
+                    <input name="email" type="email" placeholder="Email *"
+                        aria-label="Email" autocomplete="email" required>
+                    <input name="marca" type="text" placeholder="Marca o empresa *"
+                        aria-label="Marca o empresa" required>
+
+                    <select name="servicio" aria-label="Servicio de interés" required>
+                        <option value="" disabled selected>Servicio de interés *</option>
+                        <option>Social Media &amp; Content</option>
+                        <option>Creative &amp; Branding</option>
+                        <option>Paid Media &amp; Performance</option>
+                        <option>Growth &amp; Analytics</option>
+                        <option>Otro / No estoy seguro</option>
+                    </select>
+
+                    <textarea name="mensaje" placeholder="Contame sobre tu proyecto *"
+                        aria-label="Mensaje" required></textarea>
+
+                    <button class="button" type="submit">Enviar consulta →</button>
+                    <p data-form-status role="status"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
     </main>
     <footer class="footer">
         <div class="container footer-grid">
@@ -392,6 +408,7 @@
         </div>
     </footer>
     <script src="js/main.js" defer></script>
+    <script src="./js/contact-form.js"></script>
 </body>
 
 </html>
