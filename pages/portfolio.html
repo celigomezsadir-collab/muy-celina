@@ -47,6 +47,42 @@
                     margin-block: 0 28px !important;
                 }
             }
+        .portfolio-photo {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+}
+
+.portfolio-photo img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    aspect-ratio: 4 / 5;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+}
+
+/* Tablet y mobile */
+@media (max-width: 900px) {
+    .portfolio-photo {
+        justify-content: center;
+        margin-top: 24px;
+    }
+
+    .portfolio-photo img {
+        max-width: 380px;
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .portfolio-photo img {
+        max-width: 100%;
+    }
+}
     </style>
 </head>
 
@@ -78,29 +114,13 @@
                         <p>Actualmente lidero la estrategia de marketing y canales digitales de Veterinaria Alem en Argentina y Uruguay, además de desarrollar proyectos web y de crecimiento digital para diversas marcas.</p>
                         <a class="button about-hero__cta" href="#trabajos">VER MIS PROYECTOS ↓</a>
                     </div>
-                    <div class="about-collage" aria-label="Collage de fotografías de Celina">
-                        <div class="about-collage__sticker" aria-hidden="true">CREATIVA<br>+ ESTRATÉGICA</div>
-                        <figure class="about-polaroid about-polaroid--mirror"><img
-                                src="../assets/images/sobre-mi/en-movimiento.jpg"
-                                alt="Celina, selfie en el ascensor con blazer negro" width="960" height="1280">
-                            <figcaption>en movimiento ✳</figcaption>
-                        </figure>
-                        <figure class="about-polaroid about-polaroid--main"><span class="about-polaroid__tape"
-                                aria-hidden="true"></span><img src="../assets/images/sobre-mi/celi-editorial.webp"
-                                alt="Celina con campera animal print y anteojos" width="1023" height="1280"
-                                fetchpriority="high">
-                            <figcaption>muy yo ♡</figcaption>
-                        </figure>
-                        <figure class="about-polaroid about-polaroid--coffee"><img
-                                src="../assets/images/sobre-mi/celi-cafe.webp"
-                                alt="Celina disfrutando un café al aire libre" width="960" height="1280">
-                            <figcaption>café, siempre</figcaption>
-                        </figure>
-                        <figure class="about-polaroid about-polaroid--event"><img
-                                src="../assets/images/sobre-mi/celi-evento.webp"
-                                alt="Celina en un evento con iluminación roja" width="960" height="1280">
-                            <figcaption>un poco de vida</figcaption>
-                        </figure>
+                    <div class="portfolio-photo">
+                        <img 
+                            src="../assets/images/sobre-mi/celi-editorial.webp"
+                            alt="Celina Gómez Sadir"
+                            width="1023"
+                            height="1280"
+                            fetchpriority="high">
                     </div>
                 </div>
                 <div class="about-hero__bottom"><span>ESTRATEGIA · CONTENIDO · ANÁLISIS</span><span>DESLIZÁ PARA
